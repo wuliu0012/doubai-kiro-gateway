@@ -20,4 +20,6 @@ The native cache session implementation adapts session identity, bounded convers
 
 改版编写者：豆白 (Doubai).
 
+The project and the original additions in this modification are licensed under the MIT License in LICENSE. Adapted portions from kiro.cache retain the BSD 3-Clause terms in LICENSE.kiro-cache.
+
 The project remains a derivative of the two credited projects. Doubai's attribution identifies the modification work and does not replace upstream authorship or license notices. Retain both license files and this notice when redistributing the derived code.
