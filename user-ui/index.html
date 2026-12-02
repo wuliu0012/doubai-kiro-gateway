@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- ?v= 用于击穿浏览器 favicon 缓存（该路径走 Cache-Control: max-age=3600） -->
+    <link rel="icon" type="image/svg+xml" href="/kiro-icon.svg?v=aurora" />
+    <link rel="alternate icon" type="image/png" href="/kiro-icon.png?v=aurora" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      (function () {
+        var stored = localStorage.getItem('user-ui-theme');
+        if (stored !== 'light') {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+    <title>Kiro2CCProxy - 用量监控</title>
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/plexsans-zYXzKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1syxeKYbSB4Zh.woff2" />
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/plexmono--F63fjptAgt5VM-kVkqdyU8n1i8q131nj-o.woff2" />
+    <link rel="stylesheet" href="/fonts.css" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

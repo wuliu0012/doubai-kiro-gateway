@@ -1,0 +1,55 @@
+/target
+/AGENTS.md
+/config.json
+/credentials.json
+/.idea
+/test.json
+/admin-ui/node_modules/
+/admin-ui/dist/
+/admin-ui/pnpm-lock.yaml
+/admin-ui/package-lock.json
+/admin-ui/tsconfig.tsbuildinfo
+/credentials.*
+/kiro_balance_cache.json
+/kiro_stats.json
+*.command
+!run-local-service-mac.command
+.DS_Store
+/user-ui/node_modules/
+/user-ui/dist/
+/user-ui/tsconfig.tsbuildinfo
+/user-ui/pnpm-lock.yaml
+/user-ui/package-lock.json
+
+# Runtime files
+kiro-rs.pid
+logs/
+server.env
+.env
+
+# app/config sensitive files
+/app/config/config.json
+/app/config/credentials*.json
+/app/config/api_keys.json
+/app/config/api_key_usage.json
+/app/config/kiro_*.json
+/app/config/ip2region_v4.xdb
+
+# Playwright MCP 调试临时文件
+/.playwright-mcp/
+/verify-*.png
+/sidebar-footer-*.png
+
+.history
+# Deployment-only state
+/api_keys.json
+/api_key_usage.json
+/api_key_id_counter.json
+/usage.jsonl
+/promptcache*.json
+/cache_metering.json
+/.env.*
+!/server.env.example
+*.pem
+*.key
+*.p12
