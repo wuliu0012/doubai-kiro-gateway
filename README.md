@@ -4,6 +4,8 @@
 
 **改版编写者：豆白。**
 
+本项目及本改版新增代码采用 **[MIT License](LICENSE)**。来自 kiro.cache 的移植部分同时保留其 [BSD-3-Clause 许可声明](LICENSE.kiro-cache)，来源说明见 [NOTICE.md](NOTICE.md)。
+
 以 2cc 为主体，保留协议转换、流式回复、账号管理与控制台，并将 kiro.cache 的会话复用和前缀稳定思路移植到原生请求处理流程。
 
 ## 来源与署名
